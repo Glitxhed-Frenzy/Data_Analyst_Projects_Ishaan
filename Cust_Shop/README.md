@@ -95,7 +95,7 @@ Five slicers are available for subscription status, gender, category, shipping t
 
 ### Dashboard Overview
 
-![Customer Shopping Behaviour Dashboard](Cust_Shop/screenshots/cust_shop_dash_ss.png)
+![Customer Shopping Behaviour Dashboard](screenshots/cust_shop_dash_ss.png)
 
 
 ## How to Run the Project
